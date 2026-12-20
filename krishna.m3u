@@ -18564,3 +18564,5 @@ https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 http://58.147.140.106:8000/play/a0bi/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryScience.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" group-title="Science",Discovery Science (India) (576p)
+http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
