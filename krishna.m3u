@@ -18603,3 +18603,8 @@ http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
   </body>
 </html>
     <p>Details: cache-bur-kbur8200089-BUR 1798228856 2400134410</p>
+https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
+http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
+#EXTINF:-1 tvg-id="TLC.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png" group-title="Lifestyle",TLC (India) (576p)
+http://45.251.32.131:8096/TLC/index.m3u8
+http://45.251.32.131:8096/TLC_HD/index.m3u8
