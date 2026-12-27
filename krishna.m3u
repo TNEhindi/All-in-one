@@ -18609,3 +18609,9 @@ http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
 http://45.251.32.131:8096/TLC/index.m3u8
 http://45.251.32.131:8096/TLC_HD/index.m3u8
     <p>Details: cache-hhr-khhr2060032-HHR 1798311647 293079091</p>
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8
+#EXTINF:-1 tvg-id="ZeeTalkies.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png" group-title="Movies",Zee Talkies (1080p)
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8
