@@ -18628,6 +18628,8 @@ http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png" group-title="Documentary",Investigation Discovery (India) HD (1080p)
 http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
+https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV4Urdu.iq@SD" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="Religious",Imam Hussein TV4 Urdu (1080p)
 #EXTINF:-1 tvg-id="4TVNews.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png" group-title="News",4TV News (576p)
 https://cdn.pishow.tv/ott/live/1007/master.m3u8
 #EXTINF:-1 tvg-id="6TVTelugu.in@SD" tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="News",6 TV Telugu (576p)
